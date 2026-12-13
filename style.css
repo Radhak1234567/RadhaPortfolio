@@ -1,0 +1,400 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #0b1120;
+    color: #ffffff;
+    font-family: 'Poppins', Arial, sans-serif;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* HEADER */
+
+.header {
+    background: #111c32;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 700;
+    color: white;
+    text-decoration: none;
+}
+
+.logo span,
+.page h1 span,
+.hero h1 span {
+    color: #38bdf8;
+}
+
+.nav {
+    display: flex;
+    gap: 22px;
+}
+
+.nav a {
+    color: #cbd5e1;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav a:hover,
+.nav a.active {
+    color: #38bdf8;
+}
+
+/* HAMBURGER */
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: #38bdf8;
+    font-size: 30px;
+    cursor: pointer;
+    line-height: 1;
+}
+
+/* HOME */
+
+.hero {
+    max-width: 1150px;
+    min-height: 78vh;
+    margin: auto;
+    padding: 60px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.welcome {
+    color: #38bdf8;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+    font-size: 13px;
+}
+
+.hero h1 {
+    font-size: clamp(30px, 5vw, 50px);
+    line-height: 1.3;
+}
+
+.hero h2 {
+    margin: 15px 0;
+    color: #cbd5e1;
+    font-size: 23px;
+}
+
+.hero-content > p:not(.welcome) {
+    color: #94a3b8;
+    line-height: 1.8;
+}
+
+.hero-image img {
+    width: 270px;
+    height: 270px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #38bdf8;
+}
+
+/* BUTTONS */
+
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #38bdf8;
+    color: #0b1120;
+    padding: 12px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: white;
+    transform: translateY(-2px);
+}
+
+.outline {
+    background: transparent;
+    color: #38bdf8;
+    border: 1px solid #38bdf8;
+}
+
+.social-links {
+    display: flex;
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.social-links a {
+    color: #38bdf8;
+    text-decoration: none;
+}
+
+/* OTHER PAGES */
+
+.page {
+    max-width: 1100px;
+    margin: auto;
+    min-height: 75vh;
+    padding: 60px 25px;
+    text-align: center;
+}
+
+.page h1 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    color: #94a3b8;
+    margin-bottom: 30px;
+}
+
+/* CARDS */
+
+.card {
+    background: #14213a;
+    border: 1px solid #263c5c;
+    border-radius: 12px;
+    padding: 25px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #38bdf8;
+}
+
+.card h2,
+.card h3 {
+    color: #38bdf8;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #cbd5e1;
+    line-height: 1.8;
+    margin-bottom: 10px;
+}
+
+.about-card {
+    text-align: left;
+    margin: 30px 0;
+}
+
+/* GRID */
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-top: 30px;
+}
+
+.projects {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.tags {
+    color: #38bdf8;
+    font-size: 13px;
+    margin-top: 15px;
+    line-height: 1.8;
+}
+
+/* CONTACT */
+
+.contact-card {
+    max-width: 600px;
+    margin: 30px auto;
+}
+
+.contact-card h3 {
+    margin-top: 20px;
+}
+
+.contact-card h3:first-child {
+    margin-top: 0;
+}
+
+.contact-card a {
+    color: #38bdf8;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+/* FOOTER */
+
+footer {
+    background: #111c32;
+    text-align: center;
+    padding: 20px;
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+/* TABLET */
+
+@media (max-width: 850px) {
+    .header {
+        padding: 18px 5%;
+    }
+
+    .nav {
+        gap: 14px;
+    }
+
+    .hero {
+        padding: 45px 25px;
+        gap: 25px;
+    }
+
+    .hero-image img {
+        width: 220px;
+        height: 220px;
+    }
+
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+
+    .header {
+        padding: 16px 20px;
+        min-height: 65px;
+    }
+
+    /* Show hamburger */
+    .menu-toggle {
+        display: block;
+    }
+
+    /* Hide navigation initially */
+    .nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: #111c32;
+        flex-direction: column;
+        align-items: center;
+        gap: 0;
+        padding: 10px 0;
+        border-top: 1px solid #263c5c;
+        box-shadow: 0 8px 15px rgba(0,0,0,0.3);
+    }
+
+    /* Show navigation after clicking hamburger */
+    .nav.open {
+        display: flex;
+    }
+
+    .nav a {
+        width: 100%;
+        text-align: center;
+        padding: 14px;
+        font-size: 16px;
+    }
+
+    .nav a:hover,
+    .nav a.active {
+        background: #1c2b45;
+    }
+
+    /* Home section */
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 40px 22px;
+        min-height: auto;
+        gap: 30px;
+    }
+
+    .hero-content {
+        width: 100%;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero h2 {
+        font-size: 20px;
+    }
+
+    .hero-image img {
+        width: 180px;
+        height: 180px;
+    }
+
+    .buttons,
+    .social-links {
+        justify-content: center;
+    }
+
+    .page {
+        padding: 40px 18px;
+    }
+
+    .page h1 {
+        font-size: 30px;
+    }
+
+    /* One card per row */
+    .grid,
+    .projects {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .card {
+        padding: 20px;
+    }
+
+    .about-card {
+        text-align: left;
+    }
+
+    .contact-card {
+        width: 100%;
+    }
+
+    footer {
+        font-size: 12px;
+    }
+}
